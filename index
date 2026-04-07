@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Job Prayers: April 7 - April 14</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #F9F9F9; color: #333; background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('https://i.imgur.com/4Y6H2JZ.png'); background-size: cover; background-position: center; }
+    header { background: rgba(232, 244, 248, 0.9); padding: 25px; text-align: center; backdrop-filter: blur(5px); }
+    h1 { margin: 0; font-size: 2em; color: #0A3D62; text-shadow: 1px 1px 2px #aaa; }
+    section { display: flex; flex-direction: column; align-items: center; padding: 20px; }
+    .day-container { display: flex; justify-content: space-around; flex-wrap: wrap; margin-bottom: 20px; width: 100%; max-width: 1200px; }
+    .prayer-card { position: relative; background: rgba(255, 255, 255, 0.95); border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); width: 45%; margin: 10px; padding: 20px; backdrop-filter: blur(3px); }
+    .prayer-card h2 { margin-top: 0; display: flex; align-items: center; }
+    .prayer-card .icon { margin-right: 10px; font-size: 1.5em; }
+    .prayer-card::before { content: ''; position: absolute; width: 40px; height: 40px; top: 15px; right: 15px; background-size: contain; background-repeat: no-repeat; }
+    .prayer-card.christian::before { background-image: url('https://i.imgur.com/TcV4j8F.png'); }
+    .prayer-card.islamic::before { background-image: url('https://i.imgur.com/6aQZz6p.png'); }
+    .verse { font-style: italic; margin: 10px 0; color: #555; }
+    @media (max-width: 800px) { .prayer-card { width: 90%; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Daily Job Prayers (April 7 - April 14)</h1>
+<p>Christian & Islamic Guidance for Provision and Work</p>
+</header>
+<section><!-- Day 1 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 7</h2>
+<p>Lord, guide me today as I seek opportunities and provision. Help me work diligently and trust in Your plan.</p>
+<p class="verse">Philippians 4:19 – "And my God will meet all your needs according to the riches of his glory in Christ Jesus."</p>
+<p class="verse">Proverbs 3:5-6 – "Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 7</h2>
+<p>O Allah, open for me the doors of halal sustenance and guide me to the best opportunities today.</p>
+<p class="verse">Al-Baqarah 2:186 – "Indeed I am near. I respond to the call of the caller when he calls upon Me."</p>
+<p class="verse">At-Talaq 65:2-3 – "And whoever fears Allah – He will make for him a way out and provide for him from where he does not expect."</p>
+</div>
+</div><!-- Day 2 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 8</h2>
+<p>Lord, grant me wisdom in interviews and applications, and open doors for provision according to Your will.</p>
+<p class="verse">Matthew 7:7 – "Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you."</p>
+<p class="verse">Colossians 3:23 – "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 8</h2>
+<p>O Allah, provide me sustenance from sources I do not expect and guide my efforts today to success.</p>
+<p class="verse">Surah Al-Mulk 67:15 – "It is He who made the earth tame for you – so walk among its slopes and eat of His provision."</p>
+<p class="verse">Al-Baqarah 2:272 – "Whatever good you spend benefits your own soul; you will not be wronged."</p>
+</div>
+</div><!-- Day 3 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 9</h2>
+<p>Lord, help me discern the right opportunities and bless my efforts as I seek work that glorifies You.</p>
+<p class="verse">Psalm 37:4-5 – "Delight yourself in the Lord, and he will give you the desires of your heart. Commit your way to the Lord; trust in him, and he will act."</p>
+<p class="verse">James 1:5 – "If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 9</h2>
+<p>O Allah, guide my choices, increase my provision, and bless my work with barakah today and always.</p>
+<p class="verse">Surah Ash-Shuraa 42:36 – "Whatever mercy Allah opens for people, none can withhold it."</p>
+<p class="verse">Surah Al-Ankabut 29:69 – "And those who strive for Us – We will surely guide them to Our ways."</p>
+</div>
+</div><!-- Day 4 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 10</h2>
+<p>Lord, strengthen my patience as I wait for opportunities, and help me remain diligent and faithful.</p>
+<p class="verse">Galatians 6:9 – "Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up."</p>
+<p class="verse">Psalm 121:2 – "My help comes from the Lord, the Maker of heaven and earth."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 10</h2>
+<p>O Allah, grant me patience in seeking sustenance and bless the results of my efforts today.</p>
+<p class="verse">Surah Al-Baqarah 2:155-157 – "We will surely test you with something of fear and hunger, but give good tidings to the patient."</p>
+<p class="verse">Surah Al-Imran 3:159 – "And when you have decided, rely upon Allah. Indeed, Allah loves those who rely upon Him."</p>
+</div>
+</div><!-- Day 5 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 11</h2>
+<p>Lord, bless the work of my hands and guide me to opportunities that align with Your will.</p>
+<p class="verse">Deuteronomy 28:12 – "The Lord will open the heavens, the storehouse of his bounty, to send rain on your land in season and to bless all the work of your hands."</p>
+<p class="verse">1 Corinthians 10:31 – "So whether you eat or drink or whatever you do, do it all for the glory of God."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 11</h2>
+<p>O Allah, increase my sustenance and grant me success in lawful work today and always.</p>
+<p class="verse">Surah Al-Isra 17:19 – "Whoever desires the Hereafter and strives for it, We will increase for him in his striving."</p>
+<p class="verse">Surah Adh-Dhariyat 51:56 – "And I did not create the jinn and mankind except to worship Me."</p>
+</div>
+</div><!-- Day 6 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 12</h2>
+<p>Lord, let me find favor with employers and coworkers, and help me be a blessing wherever I work.</p>
+<p class="verse">Psalm 90:17 – "May the favor of the Lord our God rest on us; establish the work of our hands for us—yes, establish the work of our hands."</p>
+<p class="verse">Proverbs 16:3 – "Commit to the Lord whatever you do, and he will establish your plans."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 12</h2>
+<p>O Allah, bless the work of my hands and make my efforts fruitful today and in the future.</p>
+<p class="verse">Surah Al-Baqarah 2:261 – "The example of those who spend their wealth in the way of Allah is like a seed that grows seven ears."</p>
+<p class="verse">Surah Hud 11:88 – "Put your trust in Allah. Indeed, He is sufficient as a disposer of affairs."</p>
+</div>
+</div><!-- Day 7 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 13</h2>
+<p>Lord, help me recognize the right opportunities and bless my steps with Your guidance.</p>
+<p class="verse">Psalm 37:23 – "The Lord makes firm the steps of the one who delights in him."</p>
+<p class="verse">Isaiah 41:10 – "So do not fear, for I am with you; do not be dismayed, for I am your God."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 13</h2>
+<p>O Allah, guide my steps, open the doors of lawful provision, and bless my journey in work and life.</p>
+<p class="verse">Surah Al-Baqarah 2:272 – "Whatever good you spend benefits your own soul; you will not be wronged."</p>
+<p class="verse">Surah Al-Muzzammil 73:20 – "And rely upon Allah; and sufficient is Allah as Disposer of affairs."</p>
+</div>
+</div><!-- Day 8 --><div class="day-container">
+<div class="prayer-card christian">
+<h2><span class="icon">📖</span>Christian Prayer - April 14</h2>
+<p>Lord, thank You for the opportunities and guidance this week. Continue to provide and lead me to fruitful work.</p>
+<p class="verse">James 4:13-15 – "Now listen, you who say, ‘Today or tomorrow we will go to this or that city...’ Instead, you ought to say, ‘If it is the Lord’s will, we will live and do this or that.’"</p>
+<p class="verse">Matthew 6:33 – "But seek first his kingdom and his righteousness, and all these things will be given to you as well."</p>
+</div>
+<div class="prayer-card islamic">
+<h2><span class="icon">☪️</span>Islamic Du'a - April 14</h2>
+<p>O Allah, thank You for Your guidance and provision this week. Continue to bless my work and sustenance.</p>
+<p class="verse">Surah Al-Baqarah 2:201 – "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good."</p>
+<p class="verse">Surah Al-Mumtahanah 60:12 – "Indeed, Allah is sufficient as a Guardian."</p>
+</div>
+</div></section>
+</body>
+</html>
